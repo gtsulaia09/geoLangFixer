@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latin to Georgian Translator</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/docx/6.0.3/docx.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.2/mammoth.browser.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docx@6.0.3/build/index.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favico.png" type="image/x-icon">
+</head>
+<body>
+  <canvas id="backgroundCanvas"></canvas>
+  <div class="container">
+    <h1>Latin to Georgian Translator</h1>
+
+    <div class="file-upload">
+        <input type="file" id="fileInput" accept=".txt, .pdf, .docx" />
+        <label for="fileInput" class="upload-button">Choose File</label>
+    </div>
+    <button id="uploadButton">Upload and Translate File</button>
+
+    <div class="textarea-container">
+      <textarea id="latinText" placeholder=" "></textarea>
+      <label for="latinText">Enter Latin text here...</label>
+    </div>
+
+    <button id="translateButton">Translate</button>
+
+    <div class="textarea-container">
+      <textarea id="georgianText" readonly placeholder=" "></textarea>
+      <label for="georgianText">Georgian text will appear here...</label>
+    </div>
+
+    <button id="downloadButton" style="display: none;">Download Translated File</button>
+
+    <div class="notification" id="successNotification">Translation Successful!</div>
+  </div>
+
+  <!-- Include script.js after all libraries -->
+  <script src="script.js"></script>
+</body>
+</html>
